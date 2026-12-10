@@ -1,4 +1,4 @@
-from bisect import*;from os import listdir
+from os import listdir;from bisect import*
 p=listdir('/input')[0]
 d=map(int,open('/input/'+p).read().split())
 o=open('/output/'+p[:-3]+'.out','w')
